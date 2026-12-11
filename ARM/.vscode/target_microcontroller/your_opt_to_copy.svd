@@ -1,0 +1,3 @@
+See launch.json - `svdFile` field.
+
+Either replace it with your target .svd file or specify a path on your host machine.

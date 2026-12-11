@@ -14,7 +14,7 @@
             "executable": "build/${workspaceFolderBasename}.elf",
             "gdbPath": "path to the GDB client (e.g. /usr/bin/gdb-multiarch)",
             "configFiles": [
-                "${workspaceFolder}/.vscode/target_microcontroller/bin/openocd_empty.cfg"
+                "${workspaceFolder}/.vscode/target_microcontroller/openocd_empty.cfg"
             ],
             "svdFile": "Path to the *.svd file",
             "interface": "swd",
@@ -22,7 +22,8 @@
             "runToEntryPoint": "main",
             "targetProcessor": 0,
             "rtos": "",
-            "showDevDebugOutput": "raw"
+            "showDevDebugOutput": "raw",
+            "preLaunchTask": "make",
         },
         {
             "name": "J-Link",
@@ -39,10 +40,11 @@
             "svdFile": "Path to the *.svd file",
             "interface": "swd",
             "armToolchainPath": "path to the ARM compiler in your system",
-            "runToMain": true,
+            "runToEntryPoint": "main",
             "device": "This property is required for jlink",
             "ipAddress": null,
-            "serialNumber": null
+            "serialNumber": null,
+            "preLaunchTask": "make"
         },
         {
             "name": "ST-Util",
@@ -59,7 +61,7 @@
             "svdFile": "Path to the *.svd file",
             "interface": "swd",
             "armToolchainPath": "path to the ARM compiler in your system",
-            "runToMain": true,
+            "runToEntryPoint": "main",
             "v1": false
         },
         {
@@ -100,9 +102,6 @@
 
             // This line could prevent you from manual doing make <openocd/jlink> from a CLI
             "preLaunchTask": "make <server name>",
-
-            // Platform specific,
-            "svdFile": "Path to the *.svd file"
         }
     ]
 }

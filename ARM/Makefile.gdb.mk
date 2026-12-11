@@ -6,7 +6,7 @@ JLINK_PATH = /usr/bin/JLinkGDBServerCLExe
 CFG_FILE = /home/user/Documents/Projects/study-project-stm-nrf-dac/st_nucleo_l4.cfg
 
 # Device name for JLinkGDBServerCLExe.
-DEVICE = STM32L4xxxx
+DEVICE = #STM32L4xxxx
 
 #################################################
 # 					actions 					#

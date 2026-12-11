@@ -10,6 +10,7 @@ monitor reset halt
 set arch arm
 set _CHIPNAME <f.e. stm32l4x>
 set _ELF <path to executable>
+svd path/to/your_device.svd
 
 #*************************************************************************#
 #   .ELF FILE IS ALREADY UPLOADED INTO THE GDB CLIENT VIA COMMAND LINE    #

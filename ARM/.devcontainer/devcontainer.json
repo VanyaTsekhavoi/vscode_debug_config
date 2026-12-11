@@ -1,0 +1,48 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/ubuntu
+{
+	"name": "ARM MCUs container",
+	
+	// Or use an "image" field, e.g.: "mcr.microsoft.com/devcontainers/base:noble"
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+
+	"runArgs": [
+		"--network=host",
+		"--privileged",
+		"-v",
+		"/dev/bus/usb:/dev/bus/usb"
+	],
+	
+	"remoteEnv": {},
+
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	// "features": {},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Use 'postCreateCommand' to run commands after the container is created.
+	// "postCreateCommand": "uname -a",
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools-extension-pack",
+				"ms-vscode.cmake-tools",
+				"marus25.cortex-debug",
+				"dan-c-underwood.arm",
+				"zixuanwang.linkerscript"
+			],
+			"settings": {
+				"C_Cpp.default.intelliSenseMode": "gcc-arm",
+				"C_Cpp.default.cStandard": "c23",
+				"cmake.configureOnOpen": false
+			}
+		}
+	}
+	
+	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
+	// "remoteUser": "root"
+}
